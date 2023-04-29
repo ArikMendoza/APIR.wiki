@@ -1,6 +1,6 @@
 # **Wiki**
-### * [Home](https://github.com/QuadraBoy/APIR/wiki)
+### [Home](https://github.com/QuadraBoy/APIR/wiki)
 
 # **Components**
-### * Servo
-### * Wait
+### Servo
+### Wait
