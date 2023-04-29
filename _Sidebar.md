@@ -8,3 +8,4 @@
 >- ### [Rotations](https://github.com/QuadraBoy/APIR/wiki/Rotations)
 # **Ultrasonic Sensor**
 >- ### [Introduction](https://github.com/QuadraBoy/APIR/wiki/Ultrasonic-Sensor)
+>- ### [Pin Configuration](https://github.com/QuadraBoy/APIR/wiki/Ultrasonic-Sensor-Pin-Configuration)
