@@ -2,5 +2,5 @@
 ### [Home](https://github.com/QuadraBoy/APIR/wiki)
 
 # **Components**
-### Servo
-### Wait
+### Servo Motor
+#### [Introduction](https://github.com/QuadraBoy/APIR/wiki/Servo)
