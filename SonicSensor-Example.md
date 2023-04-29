@@ -1,7 +1,10 @@
 ```cpp
 #include "SonicSensor.h"
 
-SonicSensor sensor(1, 2);
+#define TRIG_PIN 1
+#define ECHO_PIN 2
+
+SonicSensor sensor(TRIG_PIN, ECHO_PIN);
 
 void setup() {
   sensor.setup();
