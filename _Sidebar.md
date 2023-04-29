@@ -11,6 +11,6 @@
 >- ### [Pin Configuration](https://github.com/QuadraBoy/APIR/wiki/Ultrasonic-Sensor-Pin-Configuration)
 
 # **Code Examples**
->- ### [BetterServo Code Examples]()
+>- ### [BetterServo Code Examples](https://github.com/QuadraBoy/APIR/wiki/SonicSensor-Example)
 >- ### [SonicSensor Code Examples]()
 >- ### [WaterSensor Code Examples]()
