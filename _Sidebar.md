@@ -6,6 +6,11 @@
 >- ### [Introduction](https://github.com/QuadraBoy/APIR/wiki/Servo)
 >- ### [Wire Configuration](https://github.com/QuadraBoy/APIR/wiki/Wire-Configuration)
 >- ### [Rotations](https://github.com/QuadraBoy/APIR/wiki/Rotations)
-# **Ultrasonic Sensor**
+### **Ultrasonic Sensor**
 >- ### [Introduction](https://github.com/QuadraBoy/APIR/wiki/Ultrasonic-Sensor)
 >- ### [Pin Configuration](https://github.com/QuadraBoy/APIR/wiki/Ultrasonic-Sensor-Pin-Configuration)
+
+# **Code Examples**
+>- ###[BetterServo Code Examples]()
+>- ###[SonicSensor Code Examples]()
+>- ###[WaterSensor Code Examples]()
