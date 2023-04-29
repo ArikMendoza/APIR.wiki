@@ -13,4 +13,4 @@
 # **Code Examples**
 >- ### [BetterServo Code Examples](https://github.com/QuadraBoy/APIR/wiki/BetterServo-Example)
 >- ### [SonicSensor Code Examples](https://github.com/QuadraBoy/APIR/wiki/SonicSensor-Example)
->- ### [WaterSensor Code Examples]()
+>- ### [WaterSensor Code Examples](https://github.com/QuadraBoy/APIR/wiki/WaterSensor-Example)
