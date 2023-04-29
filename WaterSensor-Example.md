@@ -8,6 +8,7 @@ void setup() {
 }
 
 void loop() {
+  // WaterLevel: EMPTY, SMALL, MEDIUM, LARGE
   WaterLevel level = sensor.getLevel();
 }
 ```
