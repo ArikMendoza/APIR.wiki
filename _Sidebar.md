@@ -5,3 +5,4 @@
 ### Servo Motor
 ### [Introduction](https://github.com/QuadraBoy/APIR/wiki/Servo)
 ### [Wire Configuration](https://github.com/QuadraBoy/APIR/wiki/Wire-Configuration)
+### [Rotations](https://github.com/QuadraBoy/APIR/wiki/Rotations)
