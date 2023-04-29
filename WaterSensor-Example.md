@@ -1,7 +1,9 @@
 ```cpp
 #include "WaterSensor.h"
 
-WaterSensor sensor(A1);
+#define WATER_SENSOR_PIN A1
+
+WaterSensor sensor(WATER_SENSOR_PIN);
 
 void setup() {
   sensor.setup();
