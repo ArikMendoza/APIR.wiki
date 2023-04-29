@@ -7,4 +7,4 @@
 >- ### [Wire Configuration](https://github.com/QuadraBoy/APIR/wiki/Wire-Configuration)
 >- ### [Rotations](https://github.com/QuadraBoy/APIR/wiki/Rotations)
 # **Ultrasonic Sensor**
->- ### Introduction
+>- ### [Introduction](https://github.com/QuadraBoy/APIR/wiki/Ultrasonic-Sensor)
