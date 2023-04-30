@@ -1,5 +1,3 @@
-# BetterServo Class
-
 ## Constructors
 ```cpp
 BetterServo servo(unsigned int pin);
