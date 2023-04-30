@@ -39,3 +39,4 @@ int getDuration()
 int getDistance(MeasureType type)
 ```
 #### This function returns the distance.
+#### Possible Measure Types: CENTIMETERS, INCHES, METERS
