@@ -9,14 +9,13 @@ BetterServo servo(unsigned int pin);
 ```cpp
 void setup()
 ```
+#### This function setups the servo motor.
 
 ## getPin
 ```cpp
 int getPin()
 ```
 #### This function returns the pin.
-
-#### This function setups the servo motor.
 
 ### getCurrentAngle
 ```cpp
