@@ -11,7 +11,7 @@ void setup() {
 }
 
 void loop() {
-  //NOTE: sensor.begin() must be called first before accesing the distance!!!
+  //NOTE: sensor.begin() must be called first before accessing the distance!!!
   sensor.begin();
 
   int cm = sensor.getDistance(CENTIMETERS);
