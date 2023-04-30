@@ -1,6 +1,9 @@
 # **Wiki**
 - ### [Home](https://github.com/QuadraBoy/APIR/wiki)
 
+# **Library Documentation**
+### [BetterServo](https://github.com/QuadraBoy/APIR/wiki/BetterServo-Class)
+
 # **Components**
 ### Servo Motor
 >- ### [Introduction](https://github.com/QuadraBoy/APIR/wiki/Servo)
