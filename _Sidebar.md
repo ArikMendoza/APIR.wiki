@@ -3,6 +3,7 @@
 
 # **Library Documentation**
 ### [BetterServo](https://github.com/QuadraBoy/APIR/wiki/BetterServo-Class)
+### [SonicSensor](https://github.com/QuadraBoy/APIR/wiki/SonicSensor-Class)
 
 # **Components**
 ### Servo Motor
