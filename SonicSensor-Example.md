@@ -14,7 +14,8 @@ void loop() {
   //NOTE: sensor.begin() must be called first before accesing the distance!!!
   sensor.begin();
 
-  int cm = sensor.getDistance(CM);
+  int cm = sensor.getDistance(CENTIMETERS);
   int inch = sensor.getDistance(INCHES);
+  int meters = sensor.getDistance(METERS);
 }
 ```
